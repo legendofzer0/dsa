@@ -1,0 +1,21 @@
+Data Structure & Algorithm (DSA) Lab Lists
+
+1. Creation, Insertion, Deletion, Updating and Display in Array//
+2. Push and Pop in Stack//
+3. Enqueue and Dequeue in Queue//
+4. Merge of Two Lists //
+5. Creation and Display in Linked List//
+6. Insertion and Deletion in Linked List
+7. Reverse a Linked List//
+8. Stack Implementation using Linked List//
+9. Queue Implementation using Linked List//
+10. Fibonacci Series using Recursion//
+11. Tower of Hanoi (ToH) Problem using Recursion//
+12. Binary Tree Traversal [Preorder, Idenorder, Postorder]//
+13. Bubble Sort//
+14. Insertion Sort//
+15. Selection Sort//
+16. Quick Sort//
+17. Counting Sort//
+18. Linear (Sequential) Search//
+19. Binary Search//
